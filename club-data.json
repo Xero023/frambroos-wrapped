@@ -69,7 +69,9 @@
       "offpasses": 42,
       "events": 193,
       "lostdef": 26,
-      "wondef": 117
+      "wondef": 117,
+      "dribbles": 2789,
+      "ballActions": 6834
     },
     {
       "id": "petra",
@@ -120,7 +122,9 @@
       "offpasses": 49,
       "events": 188,
       "lostdef": 38,
-      "wondef": 83
+      "wondef": 83,
+      "dribbles": 2682,
+      "ballActions": 6510
     },
     {
       "id": "snoek",
@@ -171,7 +175,9 @@
       "offpasses": 22,
       "events": 124,
       "lostdef": 31,
-      "wondef": 11
+      "wondef": 11,
+      "dribbles": 1210,
+      "ballActions": 3742
     },
     {
       "id": "terry",
@@ -222,7 +228,9 @@
       "offpasses": 64,
       "events": 161,
       "lostdef": 38,
-      "wondef": 94
+      "wondef": 94,
+      "dribbles": 2725,
+      "ballActions": 6665
     },
     {
       "id": "mo",
@@ -273,7 +281,9 @@
       "offpasses": 22,
       "events": 129,
       "lostdef": 48,
-      "wondef": 118
+      "wondef": 118,
+      "dribbles": 1378,
+      "ballActions": 3366
     },
     {
       "id": "wheatley",
@@ -324,7 +334,9 @@
       "offpasses": 15,
       "events": 141,
       "lostdef": 37,
-      "wondef": 138
+      "wondef": 138,
+      "dribbles": 1302,
+      "ballActions": 3305
     }
   ],
   "bestMatch": {

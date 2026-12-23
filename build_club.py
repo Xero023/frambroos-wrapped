@@ -28,7 +28,7 @@ for name,a in players.items():
  er=[r for r in rr if r['ev']]
  assert len(er)==tt['eventMatches']
  e=lambda *codes:sum(r['ev'].get(k,0) for r in er for k in codes)
- a.update(aerial=e(265),defair=e(266),lost=e(105,106,107),won=e(108,109,110),yellow=e(95,213),fouls=e(2,3),offsides=e(104),offpasses=e(153),events=len(er),lostdef=e(105),wondef=e(108))
+ a.update(aerial=e(265),defair=e(266),lost=e(105,106,107),won=e(108,109,110),yellow=e(95,213),fouls=e(2,3),offsides=e(104),offpasses=e(153),events=len(er),lostdef=e(105),wondef=e(108),dribbles=e(174),ballActions=e(215,216,153,217,218,174,108,109,110))
  assert e(6)==tt['interceptions'],(name,e(6),tt['interceptions'])
 snap=dict(c.execute('select * from club_snapshots where club_id=? order by taken_at desc limit 1',(club,)).fetchone())
 assert sum(snap[k] for k in ['wins','ties','losses'])==snap['games_played']
