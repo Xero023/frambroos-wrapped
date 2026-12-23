@@ -19,7 +19,7 @@
       const tag=p.available?"a":"article";
       const attr=p.available?' href="'+esc(p.id)+'.html" aria-label="Open '+esc(p.name)+'s Wrapped"':'';
       return '<'+tag+' class="player-card '+(p.available?"available":"")+'"'+attr+'>'+
-        photo(p.photo,"",p.name)+'<span class="state">'+(p.available?"Bekijk Wrapped":"Volgt")+'</span><h3>'+esc(p.name)+'</h3><p>'+esc(p.role)+'</p>'+(p.available?'<span class="card-arrow" aria-hidden="true">→</span>':'')+'</'+tag+'>';
+        photo(p.photo,"",p.name)+'<span class="state">'+(p.available?"Bekijk Wrapped":"Volgt")+'</span><h3>'+esc(p.name)+'</h3><p>'+esc(p.role)+'</p>'+(p.available?'<i class="card-arrow ui-arrow" aria-hidden="true"></i>':'')+'</'+tag+'>';
     }).join("");
     wirePhotos($("roster"));
   }
@@ -50,7 +50,7 @@
   }
   function matchMarkup(match) {return match?'<div class="match-strip"><strong>'+esc(match.score)+'</strong><span>'+esc(match.detail)+'</span></div>':"";}
   function badgeMarkup(awards) {
-    const symbol={creator:"↗",defender:"◆",discipline:""};
+    const symbol={creator:"",defender:"",discipline:""};
     return '<div class="badge-list">'+awards.map(a=>'<div class="award-row"><div class="award-medal '+esc(a.kind)+'" aria-hidden="true"><span class="award-symbol">'+symbol[a.kind]+'</span></div><div class="award-text"><h2>'+esc(a.title)+'</h2><p>'+esc(a.achievement)+' · '+fmt(a.value)+'</p><small>'+esc(a.scope)+'</small></div></div>').join("")+'</div>';
   }
   function renderSlide(slide) {
@@ -86,7 +86,6 @@
     const slides=bennieSlides(data), total=slides.length;
     const stepFromHash=()=>Math.min(total-1,Math.max(0,Math.floor(Number(location.hash.replace("#",""))||1)-1));
     let index=stepFromHash();
-    $("method-text").textContent=data.methodology;
     $("progress").innerHTML=slides.map((_,i)=>'<button type="button" aria-label="Ga naar slide '+(i+1)+'" data-step="'+i+'"></button>').join("");
     const progress=[...$("progress").querySelectorAll("button")];
     function paint(updateUrl=true) {
@@ -101,17 +100,18 @@
         if(i===index)p.setAttribute("aria-current","step");else p.removeAttribute("aria-current");
       });
       $("prev").disabled=index===0;
-      $("next").textContent=index===total-1?"↺":"→";
-      $("next").setAttribute("aria-label",index===total-1?"Bekijk opnieuw":"Volgende slide");
+      $("next").innerHTML=index===total-1?"Klaar":'<i class="ui-arrow" aria-hidden="true"></i>';
+      $("next").classList.toggle("finish",index===total-1);
+      $("next").setAttribute("aria-label",index===total-1?"Terug naar alle spelers":"Volgende slide");
       $("feedback").textContent="";
       $("download").hidden=s.kind!=="poster";
+      $("control-hint").hidden=s.kind==="poster";
       if(updateUrl)history.replaceState(null,"","#"+(index+1));
     }
     function go(i){index=Math.min(total-1,Math.max(0,i));paint();}
     progress.forEach((p,i)=>p.addEventListener("click",()=>go(i)));
     $("prev").addEventListener("click",()=>go(index-1));
-    $("next").addEventListener("click",()=>go(index===total-1?0:index+1));
-    $("restart").addEventListener("click",()=>go(0));
+    $("next").addEventListener("click",()=>{if(index===total-1)location.href="index.html";else go(index+1);});
     window.addEventListener("hashchange",()=>{index=stepFromHash();paint(false);});
     document.addEventListener("keydown",e=>{
       if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||["INPUT","TEXTAREA","SELECT"].includes(e.target.tagName))return;
@@ -127,13 +127,6 @@
       if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3)go(index+(dx<0?1:-1));start=null;
     },{passive:true});
     $("download").addEventListener("click",async()=>{try{await downloadPoster(data);$("feedback").textContent="Poster gedownload.";}catch{$("feedback").textContent="Download mislukt. Probeer opnieuw.";}});
-    $("share").addEventListener("click",async()=>{
-      try{
-        if(navigator.share){await navigator.share({title:"Bennie · Frambroos Wrapped 2026",url:location.href});return;}
-        if(navigator.clipboard){await navigator.clipboard.writeText(location.href);$("feedback").textContent="Link gekopieerd.";}
-        else $("feedback").textContent="Kopieer de link uit de adresbalk.";
-      }catch(e){if(e.name!=="AbortError")$("feedback").textContent="Kopieer de link uit de adresbalk.";}
-    });
     paint();
   }
   fetch("stats.json?v=2").then(r=>{if(!r.ok)throw new Error("Data niet gevonden");return r.json();}).then(data=>{

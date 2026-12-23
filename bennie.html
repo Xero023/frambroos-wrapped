@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0b0d">
   <title>Bennie · Frambroos Wrapped 2026</title>
-  <link rel="stylesheet" href="wrapped.css?v=2">
-  <script defer src="wrapped.js?v=2"></script>
+  <link rel="stylesheet" href="wrapped.css?v=3">
+  <script defer src="wrapped.js?v=3"></script>
 </head>
 <body data-page="story" data-player="bennie">
   <div class="shell story-shell">
     <header class="topbar">
       <a class="brand" href="index.html"><img src="crest.png" alt="" width="34" height="34"><span>FRAMBROOS<span class="brand-sub">WRAPPED / 2026</span></span></a>
-      <a class="quiet-link" href="index.html">Alle spelers <span aria-hidden="true">↗</span></a>
+      <a class="quiet-link" href="index.html">Alle spelers</a>
     </header>
     <main class="story-layout">
       <div class="story-frame">
@@ -20,14 +20,12 @@
         <div id="progress" class="progress" aria-label="Kies een slide"></div>
         <section id="slide" class="slide" aria-label="Bennies Wrapped" aria-live="polite"><div class="slide-content"><p>De cijfers laden…</p></div></section>
         <nav class="story-controls" aria-label="Slide navigatie">
-          <button id="prev" class="nav-button" type="button" aria-label="Vorige slide">←</button>
-          <span class="control-hint">Swipe of gebruik de pijlen</span>
-          <button id="next" class="nav-button primary" type="button" aria-label="Volgende slide">→</button>
+          <button id="prev" class="nav-button" type="button" aria-label="Vorige slide"><i class="ui-arrow left" aria-hidden="true"></i></button>
+          <span id="control-hint" class="control-hint">Swipe of gebruik de pijlen</span><button id="download" type="button" class="poster-download" hidden>Download poster</button>
+          <button id="next" class="nav-button primary" type="button" aria-label="Volgende slide"><i class="ui-arrow" aria-hidden="true"></i></button>
         </nav>
-        <div class="story-bottom"><button id="share" type="button" class="text-button">Deel deze slide ↗</button><button id="download" type="button" class="text-button download" hidden>Download poster ↓</button><button id="restart" type="button" class="text-button">Opnieuw ↺</button></div>
         <p id="feedback" class="feedback" role="status"></p>
-        <details class="method"><summary>Over de cijfers</summary><p id="method-text"></p></details>
-        <noscript><p>Schakel JavaScript in om de tien slides te bekijken.</p></noscript>
+        <noscript><p>Schakel JavaScript in om de twaalf slides te bekijken.</p></noscript>
       </div>
     </main>
   </div>
