@@ -24,28 +24,28 @@
       "name": "Snoek",
       "photo": "kfh-guip-023",
       "role": "De luchtmacht",
-      "available": false
+      "available": true
     },
     {
       "id": "terry",
       "name": "Terry",
       "photo": "neegek",
       "role": "De onvoorspelbare",
-      "available": false
+      "available": true
     },
     {
       "id": "mo",
       "name": "Mo",
       "photo": "highnis-023",
       "role": "De sloper",
-      "available": false
+      "available": true
     },
     {
       "id": "wheatley",
       "name": "Wheatley",
       "photo": "goodtimes-023",
       "role": "De stille kracht",
-      "available": false
+      "available": true
     }
   ],
   "bennie": {
@@ -240,6 +240,402 @@
         "achievement": "Meeste schoten gered door de keeper",
         "value": 152,
         "scope": "Sinds 13 oktober · beschikbare eventdata"
+      }
+    ]
+  },
+  "snoek": {
+    "career": {
+      "matches": 199,
+      "goals": 132,
+      "assists": 108,
+      "rating": 7.4,
+      "mom": 32
+    },
+    "tracked": {
+      "matches": 124,
+      "goals": 89,
+      "assists": 72,
+      "shots": 328,
+      "rating": 7.399193548387097,
+      "mom": 18,
+      "gameMinutes": 10751.183333333332,
+      "wins": 69,
+      "draws": 18,
+      "losses": 37,
+      "passes": 1606,
+      "passAttempts": 2085,
+      "tackles": 77,
+      "tackleAttempts": 213,
+      "perfectRatings": 5,
+      "redCards": 3,
+      "eventMatches": 124,
+      "savedShots": 102,
+      "interceptions": 126,
+      "throughBalls": 178,
+      "secondAssists": 42,
+      "withoutMatches": 80,
+      "withoutWins": 33,
+      "teamGoals": 300
+    },
+    "duos": [
+      {
+        "name": "Bennie",
+        "matches": 118,
+        "wins": 65
+      },
+      {
+        "name": "Wheatley",
+        "matches": 86,
+        "wins": 51
+      },
+      {
+        "name": "Petra",
+        "matches": 118,
+        "wins": 66
+      },
+      {
+        "name": "Mo",
+        "matches": 89,
+        "wins": 54
+      },
+      {
+        "name": "Terry",
+        "matches": 104,
+        "wins": 62
+      }
+    ],
+    "bestAssistMatch": {
+      "opponent": "Drom IF",
+      "date": "26 oktober",
+      "assists": 3,
+      "goals": 1,
+      "score": "6–2",
+      "ties": 1
+    },
+    "bestAssistSession": {
+      "date": "26 oktober",
+      "matches": 7,
+      "assists": 8,
+      "ties": 1
+    },
+    "awards": [
+      {
+        "kind": "aerial",
+        "title": "Air Force One",
+        "achievement": "Meeste gewonnen aanvallende luchtduels",
+        "value": 557,
+        "scope": "Sinds 13 oktober · beschikbare eventdata"
+      },
+      {
+        "kind": "perfect",
+        "title": "Mr. Perfect",
+        "achievement": "Meeste perfecte 10-ratings",
+        "value": 5,
+        "scope": "Sinds 13 oktober"
+      },
+      {
+        "kind": "offside",
+        "title": "Offside King",
+        "achievement": "Meeste keren buitenspel",
+        "value": 33,
+        "scope": "Sinds 13 oktober · beschikbare eventdata"
+      }
+    ]
+  },
+  "terry": {
+    "career": {
+      "matches": 198,
+      "goals": 116,
+      "assists": 107,
+      "rating": 7.5,
+      "mom": 36
+    },
+    "tracked": {
+      "matches": 161,
+      "goals": 101,
+      "assists": 87,
+      "shots": 412,
+      "rating": 7.597515527950311,
+      "mom": 32,
+      "gameMinutes": 13971.916666666666,
+      "wins": 88,
+      "draws": 19,
+      "losses": 54,
+      "passes": 2287,
+      "passAttempts": 3246,
+      "tackles": 221,
+      "tackleAttempts": 895,
+      "perfectRatings": 4,
+      "redCards": 2,
+      "eventMatches": 161,
+      "savedShots": 151,
+      "interceptions": 280,
+      "throughBalls": 517,
+      "secondAssists": 51,
+      "withoutMatches": 43,
+      "withoutWins": 14,
+      "teamGoals": 400
+    },
+    "duos": [
+      {
+        "name": "Bennie",
+        "matches": 152,
+        "wins": 83
+      },
+      {
+        "name": "Wheatley",
+        "matches": 117,
+        "wins": 61
+      },
+      {
+        "name": "Snoek",
+        "matches": 104,
+        "wins": 62
+      },
+      {
+        "name": "Petra",
+        "matches": 152,
+        "wins": 85
+      },
+      {
+        "name": "Mo",
+        "matches": 113,
+        "wins": 64
+      }
+    ],
+    "bestAssistMatch": {
+      "opponent": "Mandje FC",
+      "date": "19 oktober",
+      "assists": 3,
+      "goals": 1,
+      "score": "5–6",
+      "ties": 3
+    },
+    "bestAssistSession": {
+      "date": "20 december",
+      "matches": 8,
+      "assists": 10,
+      "ties": 1
+    },
+    "awards": [
+      {
+        "kind": "rating",
+        "title": "The MVP",
+        "achievement": "Hoogste gemiddelde carrièrerating",
+        "value": "7,5",
+        "scope": "Carrière"
+      },
+      {
+        "kind": "hattrick",
+        "title": "Hat-trick Hero",
+        "achievement": "Meeste hattricks",
+        "value": 7,
+        "scope": "Sinds 13 oktober"
+      },
+      {
+        "kind": "offsidepass",
+        "title": "Offside Express",
+        "achievement": "Meeste passes die buitenspel opleverden",
+        "value": 64,
+        "scope": "Sinds 13 oktober · beschikbare eventdata"
+      }
+    ]
+  },
+  "mo": {
+    "career": {
+      "matches": 215,
+      "goals": 24,
+      "assists": 39,
+      "rating": 7.0,
+      "mom": 8
+    },
+    "tracked": {
+      "matches": 133,
+      "goals": 10,
+      "assists": 20,
+      "shots": 87,
+      "rating": 7.0248120300751875,
+      "mom": 5,
+      "gameMinutes": 11093.283333333333,
+      "wins": 72,
+      "draws": 16,
+      "losses": 45,
+      "passes": 1265,
+      "passAttempts": 1740,
+      "tackles": 131,
+      "tackleAttempts": 500,
+      "perfectRatings": 1,
+      "redCards": 1,
+      "eventMatches": 129,
+      "savedShots": 19,
+      "interceptions": 243,
+      "throughBalls": 345,
+      "secondAssists": 23,
+      "withoutMatches": 71,
+      "withoutWins": 30,
+      "teamGoals": 301
+    },
+    "duos": [
+      {
+        "name": "Bennie",
+        "matches": 127,
+        "wins": 68
+      },
+      {
+        "name": "Wheatley",
+        "matches": 104,
+        "wins": 56
+      },
+      {
+        "name": "Snoek",
+        "matches": 89,
+        "wins": 54
+      },
+      {
+        "name": "Petra",
+        "matches": 132,
+        "wins": 71
+      },
+      {
+        "name": "Terry",
+        "matches": 113,
+        "wins": 64
+      }
+    ],
+    "bestAssistMatch": {
+      "opponent": "FC Nozem",
+      "date": "3 december",
+      "assists": 1,
+      "goals": 1,
+      "score": "4–1",
+      "ties": 20
+    },
+    "bestAssistSession": {
+      "date": "23 oktober",
+      "matches": 9,
+      "assists": 3,
+      "ties": 2
+    },
+    "awards": [
+      {
+        "kind": "wall",
+        "title": "The Wall",
+        "achievement": "Gedeeld record tackles in één wedstrijd",
+        "value": 7,
+        "scope": "Sinds 13 oktober · gedeeld met Terry"
+      },
+      {
+        "kind": "partnership",
+        "title": "Power Duo",
+        "achievement": "Beste duo-winratio · met Snoek",
+        "value": "60,7%",
+        "scope": "Sinds 13 oktober · 89 gezamenlijke potjes"
+      },
+      {
+        "kind": "danger",
+        "title": "Danger Zone",
+        "achievement": "Meeste balverlies in eigen verdedigende derde",
+        "value": 48,
+        "scope": "Sinds 13 oktober · beschikbare eventdata"
+      }
+    ]
+  },
+  "wheatley": {
+    "career": {
+      "matches": 197,
+      "goals": 15,
+      "assists": 8,
+      "rating": 6.8,
+      "mom": 8
+    },
+    "tracked": {
+      "matches": 144,
+      "goals": 9,
+      "assists": 6,
+      "shots": 44,
+      "rating": 7.045138888888889,
+      "mom": 5,
+      "gameMinutes": 11762.733333333334,
+      "wins": 73,
+      "draws": 16,
+      "losses": 55,
+      "passes": 1287,
+      "passAttempts": 1723,
+      "tackles": 205,
+      "tackleAttempts": 788,
+      "perfectRatings": 0,
+      "redCards": 2,
+      "eventMatches": 141,
+      "savedShots": 8,
+      "interceptions": 293,
+      "throughBalls": 72,
+      "secondAssists": 18,
+      "withoutMatches": 60,
+      "withoutWins": 29,
+      "teamGoals": 323
+    },
+    "duos": [
+      {
+        "name": "Bennie",
+        "matches": 142,
+        "wins": 71
+      },
+      {
+        "name": "Snoek",
+        "matches": 86,
+        "wins": 51
+      },
+      {
+        "name": "Petra",
+        "matches": 136,
+        "wins": 71
+      },
+      {
+        "name": "Mo",
+        "matches": 104,
+        "wins": 56
+      },
+      {
+        "name": "Terry",
+        "matches": 117,
+        "wins": 61
+      }
+    ],
+    "bestAssistMatch": {
+      "opponent": "NewCamel FC",
+      "date": "30 november",
+      "assists": 1,
+      "goals": 0,
+      "score": "4–0",
+      "ties": 6
+    },
+    "bestAssistSession": {
+      "date": "25 oktober",
+      "matches": 5,
+      "assists": 1,
+      "ties": 6
+    },
+    "awards": [
+      {
+        "kind": "airdef",
+        "title": "Air Defence",
+        "achievement": "Meeste gewonnen verdedigende luchtduels",
+        "value": 121,
+        "scope": "Sinds 13 oktober · beschikbare eventdata"
+      },
+      {
+        "kind": "recover",
+        "title": "The Recovery Man",
+        "achievement": "Meeste balwinst in eigen verdedigende derde",
+        "value": 138,
+        "scope": "Sinds 13 oktober · beschikbare eventdata"
+      },
+      {
+        "kind": "marathon",
+        "title": "The Scenic Route",
+        "achievement": "Minste schoten gelost",
+        "value": 44,
+        "scope": "Sinds 13 oktober"
       }
     ]
   }

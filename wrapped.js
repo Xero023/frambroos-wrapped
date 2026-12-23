@@ -50,6 +50,58 @@
       duo:"Of jullie het nou leuk vinden of niet. Samen weten jullie precies wie de echte sterkhouders zijn.",
       recordTitle:"Een avondje anderen laten scoren.",record:(session)=>"Op "+session.date+" gaf je in "+fmt(session.matches)+" wedstrijden "+fmt(session.assists)+" assists. Dat is nog eens teamwerk.",
       painTitle:"Werkverschaffing voor keepers.",pain:"De keepers kregen geen seconde rust. De clubtopscorer schiet kennelijk ook graag hun kant op."
+    },
+    snoek:{
+      role:"The Aerial Threat",heroTitle:"Boven de rest. Letterlijk.",
+      hero:(c)=>fmt(c.matches)+" potjes. De was is inmiddels ook bijna klaar.",
+      gamesTitle:"De was moest maar even wachten.",games:"Niet iedere avond vrij, maar als je er was, wist de hele kleedkamer het.",
+      goalsTitle:"De lucht is van jou.",goals:(t)=>"Sinds oktober scoorde je gemiddeld iedere "+fmt(t.gameMinutes/t.goals)+" virtuele minuten. Volgens jezelf had dat sneller gekund.",
+      assistsTitle:"Afgeven kan dus ook.",assistsLabel:"assists in je clubcarrière",assists:"Zelfs jij laat af en toe iemand anders juichen. Petra in het bijzonder.",
+      tacklesTitle:"Ook beneden gebeurt er iets.",tackles:"Mo zal blij zijn dat je af en toe ook op eigen helft bent gesignaleerd.",
+      momTitle:"Je wist het natuurlijk al.",mom:"Bescheidenheid is nooit echt jouw sterkste statistiek geweest.",
+      impactTitle:"Gemist als je er niet bent.",impact:"Bij meer dan de helft van de clubgoals tijdens jouw wedstrijden was je betrokken. Helaas weet je dat nu ook.",
+      duo:"Net zoveel wedstrijden met Bennie als met Petra. Maar met Petra won je er eentje meer. Toeval?",
+      recordTitle:"Een avondje zonder eigenbelang.",record:(session)=>"Op "+session.date+" deelde je "+fmt(session.assists)+" assists uit. De wasmand bleef onaangeroerd.",
+      painTitle:"Niet elke bal hoeft erin.",pain:"Je hebt genoeg geschoten. De keeper van de tegenpartij heeft ook nog iets te doen."
+    },
+    terry:{
+      role:"The Everywhere Man",heroTitle:"Links, rechts, spits. Ja.",
+      hero:(c)=>fmt(c.matches)+" potjes. Niemand weet waar je loopt. Zelfs de tegenstander niet.",
+      gamesTitle:"Stilstaan is geen optie.",games:"Bennie probeert je te coachen in het Engels. Jij knikt en rent de andere kant op.",
+      goalsTitle:"Van overal gevaarlijk.",goals:(t)=>"Sinds oktober scoorde je gemiddeld iedere "+fmt(t.gameMinutes/t.goals)+" virtuele minuten. Posities zijn kennelijk een suggestie.",
+      assistsTitle:"Ook op de juiste plek.",assistsLabel:"assists in je clubcarrière",assists:"De rest wil graag weten of dit allemaal opzet was. Hou dat vooral geheim.",
+      tacklesTitle:"Zelfs op eigen helft.",tackles:"Van rechtsbuiten tot achterin. De trainer heeft inmiddels opgegeven een positie op te schrijven.",
+      momTitle:"Blijven lachen.",mom:"Volgens EA de hoogste gemiddelde carrièrerating van de zes. En gewoon weer naar de gym.",
+      impactTitle:"Overal en nergens.",impact:"Bij bijna de helft van de clubgoals tijdens jouw wedstrijden was je betrokken. Niet gek voor iemand die moeilijk te coachen is.",
+      duo:"Evenveel potjes met Bennie als met Petra. Met Petra won je er twee meer. Bennie legt het later wel uit in het Engels.",
+      recordTitle:"De assistmachine.",record:(session)=>"Op "+session.date+" gaf je "+fmt(session.assists)+" assists. Dat is een hele avond niemand kunnen vertellen waar je stond.",
+      painTitle:"Gewoon nog een keer proberen.",pain:"De keeper redt er genoeg. Je blijft vrolijk schieten alsof er niets gebeurd is."
+    },
+    mo:{
+      role:"The Enforcer",heroTitle:"Meer dan een middenvelder.",
+      hero:(c)=>fmt(c.matches)+" potjes. En minstens zoveel tactische besprekingen.",
+      gamesTitle:"De motor blijft draaien.",games:"Je stond er weer. En je hebt de rest ook keurig verteld waar zij hadden moeten staan.",
+      goalsTitle:"Af en toe zelf maar doen.",goals:(t)=>"Sinds oktober scoorde je gemiddeld iedere "+fmt(t.gameMinutes/t.goals)+" virtuele minuten. De rest van de tijd stond je hun fouten op te ruimen.",
+      assistsTitle:"Het begint op het middenveld.",assistsLabel:"assists in je clubcarrière",assists:"Een goede aanval begint bij een goede balverovering. Dat leg je desnoods nog een keer uit.",
+      tacklesTitle:"Geen doorgang.",tackles:"De tegenstander mag er langs. Alleen zonder bal. Bedankt namens de achterste vier.",
+      momTitle:"Eindelijk erkenning.",mom:"EA heeft af en toe door dat er ook een middenveld op het veld staat.",
+      impactTitle:"Niet alles staat op het scorebord.",impact:"Goals en assists zijn maar een deel van je werk. Gelukkig tellen onderscheppingen ook mee in dit overzicht.",
+      duo:"De meeste potjes met Petra. Maar de beste winratio haal je met Snoek. We gaan ervan uit dat jullie dat nooit tegen elkaar zeggen.",
+      recordTitle:"Een avondje goede aanwijzingen.",record:(session)=>"Op "+session.date+" gaf je "+fmt(session.assists)+" assists. Een gedeeld persoonlijk avondrecord. De tactiek werkte dus.",
+      painTitle:"Ook jij mag een keer schieten.",pain:"Als de voorhoede niet luistert, moet je kennelijk zelf maar op doel proberen."
+    },
+    wheatley:{
+      role:"The Engine",heroTitle:"Rustig. Sterk. Onvermoeibaar.",
+      hero:(c)=>fmt(c.matches)+" potjes. En daarna nog even een rondje hardlopen.",
+      gamesTitle:"Een warming-up voor de marathon.",games:"Waar anderen na afloop naar de kleedkamer gaan, zet jij pas echt de afstandsteller aan.",
+      goalsTitle:"Verkeerde kant van het veld.",goals:(t)=>"Sinds oktober scoorde je gemiddeld iedere "+fmt(t.gameMinutes/t.goals)+" virtuele minuten. Niet zo gek als je meestal doelpunten voorkomt.",
+      assistsTitle:"Geen poespas.",assistsLabel:"assists in je clubcarrière",assists:"Je doet liever het werk vóór de assist. Daar heeft EA helaas geen groot feest voor.",
+      tacklesTitle:"De stille kracht.",tackles:"Terwijl Mo en Snoek discussiëren, pak jij de bal gewoon af. Heerlijk.",
+      momTitle:"Ook de stille kracht valt op.",mom:"Een paar keer heeft EA daadwerkelijk naar de verdedigende middenvelder gekeken. Terecht.",
+      impactTitle:"Onmisbaar zonder de cijfers.",impact:"Je houdt de boel achterin bij elkaar. Dat levert geen goals op, maar wel een hoop opgeluchte ploeggenoten.",
+      duo:"Met Bennie speelde je het vaakst. Zijn tactische besprekingen zijn kennelijk goede ontspanning tijdens het hardlopen.",
+      recordTitle:"Eén assist is ook een record.",record:(session)=>"Op "+session.date+" gaf je een assist. Net als op vijf andere gevolgde avonden. Rustig aan met die uitschieters.",
+      painTitle:"Liever een rondje extra.",pain:"Je schiet het minst van de zes. De uitgang ligt ook niet altijd achter het vijandelijke doel."
     }
   };
   function playerSlides(data,id) {
@@ -57,7 +109,7 @@
     const profile=data.players.find(p=>p.id===id), n=narratives[id];
     const tracked="Wedstrijddata · 13 okt – 23 dec";
     const mixed="Carrièrecijfer + wedstrijddata sinds 13 okt";
-    const most=b.duos.reduce((a,x)=>x.matches>a.matches?x:a);
+    const most=[...b.duos].sort((a,x)=>x.matches-a.matches||x.wins-a.wins||a.name.localeCompare(x.name))[0];
     const best=b.duos.reduce((a,x)=>x.wins/x.matches>a.wins/a.matches?x:a);
     const mate=data.players.find(p=>p.name===most.name);
     return [
@@ -69,7 +121,7 @@
       {theme:"gold",kicker:"Man of the Match",title:n.momTitle,number:fmt(c.mom)+"×",label:"man of the match",copy:n.mom,stats:[[fmt(c.rating,1),"Gemiddelde carrièrerating"],[fmt(t.perfectRatings),"Perfecte tienen sinds 13 okt"]],source:mixed},
       {theme:"purple",kicker:"Clubimpact",title:n.impactTitle,number:pct(t.goals+t.assists,t.teamGoals,1),label:"betrokken bij de doelpunten van jouw team",copy:n.impact,meter:[{value:t.goals+t.assists,max:t.teamGoals}],stats:[[fmt(t.goals+t.assists),"Goals + assists"],[fmt(t.teamGoals),"Clubgoals met jou"],[pct(t.wins,t.matches,1),"Gewonnen met jou"],[fmt(t.wins),"Overwinningen met jou"]],source:tracked},
       {kind:"duo",theme:"purple",kicker:"Je favoriete teamgenoot",title:most.name.toUpperCase()+".",number:fmt(most.matches),label:"wedstrijden samen",copy:n.duo,portraits:[profile.photo,mate?.photo],duoNames:[profile.name,most.name],stats:[[pct(most.wins,most.matches,1),"Samen gewonnen"],[pct(best.wins,best.matches,1),"Hoogste winratio: "+best.name]],source:tracked+" · gedeelde wedstrijden"},
-      {theme:"silver",kicker:"Jouw topavond",title:n.recordTitle,number:fmt(session.assists),label:"assists op één avond",copy:n.record(session),match:{score:m.score,detail:"Tegen "+m.opponent+" op "+m.date},stats:[[fmt(session.matches),"Wedstrijden op die avond"],[fmt(m.assists),"Persoonlijk record assists in één pot"]],source:tracked+(session.date===m.date?" · dezelfde avond":" · twee verschillende records")},
+      {theme:"silver",kicker:"Jouw topavond",title:n.recordTitle,number:fmt(session.assists),label:"assists op één avond",copy:n.record(session),match:{score:m.score,detail:"Tegen "+m.opponent+" op "+m.date},stats:[[fmt(session.matches),"Wedstrijden op die avond"],[fmt(m.assists),"Persoonlijk record assists in één pot"]],source:tracked+(session.date===m.date?" · dezelfde avond":" · twee verschillende records")+(m.ties>1?" · wedstrijdrecord gedeeld":"")},
       {theme:"dark",kicker:"De pijnlijke statistiek",title:n.painTitle,number:fmt(t.shots),label:"schoten gelost sinds 13 oktober",copy:n.pain,meter:[{value:t.goals,max:t.shots},{value:t.savedShots,max:t.shots}],stats:[[fmt(t.goals),"Schoten die erin gingen"],[fmt(t.savedShots),"Gered door de keeper*"]],source:tracked+" · *eventdata: "+t.eventMatches+" potjes"},
       {kind:"badges",theme:"gold",kicker:"Frambroos Awards 2026",title:"Jouw erelijst.",awards:b.awards,source:"Records binnen de zes vaste spelers · carrière of sinds 13 okt"},
       {kind:"poster",theme:"dark",kicker:"FRAMBROOS WRAPPED / 2026",name:profile.name,role:n.role,portrait:profile.photo+"-vorm",stats:[[fmt(c.matches),"Wedstrijden"],[fmt(c.goals),"Goals"],[fmt(c.assists),"Assists"],[fmt(c.rating,1),"Rating"],[fmt(c.mom),"MOTM"],[fmt(c.goals+c.assists),"G+A"]],source:"Carrièretotalen · 23 december 2026"}
@@ -82,7 +134,7 @@
   function matchMarkup(match) {return match?'<div class="match-strip"><strong>'+esc(match.score)+'</strong><span>'+esc(match.detail)+'</span></div>':"";}
   function badgeMarkup(awards) {
     
-    return '<div class="badge-list">'+awards.map(a=>'<div class="award-row"><div class="award-medal '+esc(a.kind)+'" aria-hidden="true"><span class="award-symbol">'+""+'</span></div><div class="award-text"><h2>'+esc(a.title)+'</h2><p>'+esc(a.achievement)+' · '+fmt(a.value)+'</p><small>'+esc(a.scope)+'</small></div></div>').join("")+'</div>';
+    return '<div class="badge-list">'+awards.map(a=>'<div class="award-row"><div class="award-medal '+esc(a.kind)+'" aria-hidden="true"><span class="award-symbol">'+""+'</span></div><div class="award-text"><h2>'+esc(a.title)+'</h2><p>'+esc(a.achievement)+' · '+esc(typeof a.value==="number"?fmt(a.value):a.value)+'</p><small>'+esc(a.scope)+'</small></div></div>').join("")+'</div>';
   }
   function renderSlide(slide) {
     const heading='<p class="slide-kicker">'+esc(slide.kicker)+'</p>';
@@ -161,7 +213,7 @@
     $("download").addEventListener("click",async()=>{try{await downloadPoster(data,player);$("feedback").textContent="Poster gedownload.";}catch{$("feedback").textContent="Download mislukt. Probeer opnieuw.";}});
     paint();
   }
-  fetch("stats.json?v=4").then(r=>{if(!r.ok)throw new Error("Data niet gevonden");return r.json();}).then(data=>{
+  fetch("stats.json?v=5").then(r=>{if(!r.ok)throw new Error("Data niet gevonden");return r.json();}).then(data=>{
     if(document.body.dataset.page==="index")showRoster(data);else showStory(data);
   }).catch(()=>{
     const target=$("roster")||$("slide");target.textContent="Wrapped kon niet worden geladen. Vernieuw de pagina om het opnieuw te proberen.";

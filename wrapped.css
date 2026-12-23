@@ -45,3 +45,22 @@
 .award-medal.keeper:before{background:linear-gradient(145deg,#ffdfb4,#e99c64 45%,#7d3d22 90%)}
 .award-medal.keeper:after{background:linear-gradient(150deg,#49301f,#221211 70%)}
 .keeper .award-symbol{width:38%;height:42%;background:#f3bd82;clip-path:polygon(0 41%,14% 29%,28% 43%,28% 10%,43% 0,52% 32%,59% 0,72% 5%,72% 34%,82% 10%,95% 17%,100% 58%,80% 100%,31% 100%);transform:rotate(-8deg)}
+/* Each player's medals share the established gold, silver and bronze finishes. */
+.award-medal:is(.perfect,.hattrick,.partnership,.recover):before{background:linear-gradient(145deg,#faf1ff,#9874e0 40%,#e0cdfb 63%,#60438c)}
+.award-medal:is(.perfect,.hattrick,.partnership,.recover):after{background:linear-gradient(150deg,#3b2856,#15101d 70%)}
+.award-medal:is(.offside,.offsidepass,.danger,.marathon):before{background:linear-gradient(145deg,#ffdfb4,#e99c64 45%,#7d3d22 90%)}
+.award-medal:is(.offside,.offsidepass,.danger,.marathon):after{background:linear-gradient(150deg,#49301f,#221211 70%)}
+.award-medal .award-symbol{box-sizing:border-box}
+.award-medal:is(.aerial,.perfect,.rating,.hattrick,.wall,.partnership,.airdef,.recover,.offside,.offsidepass,.danger,.marathon) .award-symbol{width:39%;height:39%;background:#f6d675;transform:none}
+.award-medal:is(.perfect,.hattrick,.partnership,.recover) .award-symbol{background:#dfd3f7}
+.award-medal:is(.offside,.offsidepass,.danger,.marathon) .award-symbol{background:#f3bd82}
+.aerial .award-symbol{clip-path:polygon(0 10%,50% 40%,100% 10%,82% 55%,50% 95%,18% 55%)}
+.perfect .award-symbol,.rating .award-symbol{clip-path:polygon(50% 0,62% 35%,100% 38%,71% 64%,79% 100%,50% 79%,21% 100%,29% 64%,0 38%,38% 35%)}
+.offside .award-symbol{clip-path:polygon(5% 0,10% 0,100% 0,100% 58%,18% 58%,18% 100%,5% 100%)}
+.hattrick .award-symbol{clip-path:polygon(0 20%,27% 20%,27% 80%,0 80%,0 20%,36% 20%,63% 20%,63% 80%,36% 80%,36% 20%,73% 20%,100% 20%,100% 80%,73% 80%,73% 20%)}
+.offsidepass .award-symbol,.marathon .award-symbol{clip-path:polygon(0 10%,45% 50%,0 90%,20% 90%,65% 50%,20% 10%,35% 10%,80% 50%,35% 90%,55% 90%,100% 50%,55% 10%)}
+.wall .award-symbol{clip-path:polygon(0 0,44% 0,44% 29%,0 29%,0 39%,100% 39%,100% 66%,0 66%,0 77%,44% 77%,44% 100%,0 100%,0 77%,55% 77%,100% 77%,100% 100%,55% 100%,55% 0,100% 0,100% 29%,55% 29%)}
+.partnership .award-symbol{clip-path:polygon(0 12%,38% 12%,50% 25%,62% 12%,100% 12%,100% 55%,62% 90%,50% 78%,38% 90%,0 55%)}
+.danger .award-symbol{clip-path:polygon(50% 0,100% 95%,0 95%,50% 0,45% 30%,45% 62%,55% 62%,55% 30%,45% 30%,45% 73%,45% 84%,55% 84%,55% 73%,45% 73%)}
+.airdef .award-symbol{clip-path:polygon(50% 0,100% 18%,92% 70%,50% 100%,8% 70%,0 18%)}
+.recover .award-symbol{clip-path:polygon(50% 0,96% 28%,70% 28%,70% 100%,30% 100%,30% 28%,4% 28%)}
