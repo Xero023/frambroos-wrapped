@@ -19,7 +19,7 @@
       const tag=p.available?"a":"article";
       const attr=p.available?' href="'+esc(p.id)+'.html" aria-label="Open '+esc(p.name)+'s Wrapped"':'';
       return '<'+tag+' class="player-card '+(p.available?"available":"")+'"'+attr+'>'+
-        photo(p.photo,"",p.name)+'<span class="state">'+(p.available?"Bekijk Wrapped":"Volgt")+'</span><h3>'+esc(p.name)+'</h3><p>'+esc(p.role)+'</p>'+(p.available?'<i class="card-arrow ui-arrow" aria-hidden="true"></i>':'')+'</'+tag+'>';
+        photo(p.photo,"",p.name)+'<span class="state">'+(p.available?"Bekijk":"Volgt")+'</span><h3>'+esc(p.name)+'</h3><p>'+esc(p.role)+'</p>'+(p.available?'<i class="card-arrow ui-arrow" aria-hidden="true"></i>':'')+'</'+tag+'>';
     }).join("");
     wirePhotos($("roster"));
   }
