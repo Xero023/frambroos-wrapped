@@ -5,19 +5,145 @@
   "sourceCommit": "4fc55f650489640d76b71593933e73a112352be2",
   "clubMatches": 204,
   "players": [
-    {"id":"bennie","name":"Bennie","photo":"xero-023","role":"De aangever","available":true},
-    {"id":"petra","name":"Petra","photo":"konijnenlover22","role":"De doelpuntenmachine","available":false},
-    {"id":"snoek","name":"Snoek","photo":"kfh-guip-023","role":"De luchtmacht","available":false},
-    {"id":"terry","name":"Terry","photo":"neegek","role":"De onvoorspelbare","available":false},
-    {"id":"mo","name":"Mo","photo":"highnis-023","role":"De sloper","available":false},
-    {"id":"wheatley","name":"Wheatley","photo":"goodtimes-023","role":"De stille kracht","available":false}
+    {
+      "id": "bennie",
+      "name": "Bennie",
+      "photo": "xero-023",
+      "role": "De aangever",
+      "available": true
+    },
+    {
+      "id": "petra",
+      "name": "Petra",
+      "photo": "konijnenlover22",
+      "role": "De doelpuntenmachine",
+      "available": false
+    },
+    {
+      "id": "snoek",
+      "name": "Snoek",
+      "photo": "kfh-guip-023",
+      "role": "De luchtmacht",
+      "available": false
+    },
+    {
+      "id": "terry",
+      "name": "Terry",
+      "photo": "neegek",
+      "role": "De onvoorspelbare",
+      "available": false
+    },
+    {
+      "id": "mo",
+      "name": "Mo",
+      "photo": "highnis-023",
+      "role": "De sloper",
+      "available": false
+    },
+    {
+      "id": "wheatley",
+      "name": "Wheatley",
+      "photo": "goodtimes-023",
+      "role": "De stille kracht",
+      "available": false
+    }
   ],
   "bennie": {
-    "career":{"matches":300,"goals":115,"assists":167,"rating":7.3,"mom":37},
-    "tracked":{"matches":195,"goals":75,"assists":125,"shots":255,"rating":7.40974358974359,"mom":25,"gameMinutes":16689.6,"wins":97,"draws":25,"losses":73,"passes":2284,"passAttempts":3519,"tackles":265,"tackleAttempts":1155,"perfectRatings":3,"redCards":5,"eventMatches":193,"savedShots":112,"interceptions":339,"throughBalls":732,"secondAssists":44,"withoutMatches":9,"withoutWins":5},
-    "duos":[{"name":"Petra","matches":182,"wins":92},{"name":"Terry","matches":152,"wins":83},{"name":"Wheatley","matches":142,"wins":71},{"name":"Mo","matches":127,"wins":68},{"name":"Snoek","matches":118,"wins":65}],
-    "bestAssistMatch":{"opponent":"FARLIG TIGER","date":"7 december","assists":5,"goals":1,"score":"6–3"},
-    "bestAssistSession":{"date":"26 oktober","matches":7,"assists":10}
+    "career": {
+      "matches": 300,
+      "goals": 115,
+      "assists": 167,
+      "rating": 7.3,
+      "mom": 37
+    },
+    "tracked": {
+      "matches": 195,
+      "goals": 75,
+      "assists": 125,
+      "shots": 255,
+      "rating": 7.40974358974359,
+      "mom": 25,
+      "gameMinutes": 16689.6,
+      "wins": 97,
+      "draws": 25,
+      "losses": 73,
+      "passes": 2284,
+      "passAttempts": 3519,
+      "tackles": 265,
+      "tackleAttempts": 1155,
+      "perfectRatings": 3,
+      "redCards": 5,
+      "eventMatches": 193,
+      "savedShots": 112,
+      "interceptions": 339,
+      "throughBalls": 732,
+      "secondAssists": 44,
+      "withoutMatches": 9,
+      "withoutWins": 5,
+      "teamGoals": 448
+    },
+    "duos": [
+      {
+        "name": "Petra",
+        "matches": 182,
+        "wins": 92
+      },
+      {
+        "name": "Terry",
+        "matches": 152,
+        "wins": 83
+      },
+      {
+        "name": "Wheatley",
+        "matches": 142,
+        "wins": 71
+      },
+      {
+        "name": "Mo",
+        "matches": 127,
+        "wins": 68
+      },
+      {
+        "name": "Snoek",
+        "matches": 118,
+        "wins": 65
+      }
+    ],
+    "bestAssistMatch": {
+      "opponent": "FARLIG TIGER",
+      "date": "7 december",
+      "assists": 5,
+      "goals": 1,
+      "score": "6–3"
+    },
+    "bestAssistSession": {
+      "date": "26 oktober",
+      "matches": 7,
+      "assists": 10
+    },
+    "awards": [
+      {
+        "kind": "creator",
+        "title": "The Playmaker",
+        "achievement": "Meeste assists",
+        "value": 167,
+        "scope": "Carrière"
+      },
+      {
+        "kind": "defender",
+        "title": "The Ball Winner",
+        "achievement": "Meeste gewonnen tackles",
+        "value": 265,
+        "scope": "Sinds 13 oktober"
+      },
+      {
+        "kind": "discipline",
+        "title": "Early Shower Club",
+        "achievement": "Meeste rode kaarten",
+        "value": 5,
+        "scope": "Sinds 13 oktober"
+      }
+    ]
   },
   "methodology": "Carrièretotalen uit het laatste EA-ledensnapshot. Wedstrijdstatistieken uit de league- en playoffwedstrijden vanaf 13 oktober tot en met 23 december; alleen spelerregels met positieve speelseconden tellen mee. Minuten zijn virtuele wedstrijdminuten. Eventcijfers zijn afgeleid uit de in de repository gedocumenteerde EA-eventcodes; lege eventregels zijn niet als nul geteld. Duovergelijkingen zijn beschrijvend, niet causaal."
 }

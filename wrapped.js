@@ -25,32 +25,60 @@
   }
   function bennieSlides(data) {
     const b=data.bennie, c=b.career, t=b.tracked, m=b.bestAssistMatch, session=b.bestAssistSession;
-    const tracked="Gevolgde wedstrijden · 13 okt – 23 dec";
-    const career="EA-carrièretotaal · 23 december";
-    const ev="EA-eventcodes · "+t.eventMatches+" van "+t.matches+" wedstrijden";
+    const tracked="Wedstrijddata · 13 okt – 23 dec";
+    const mixed="Carrièrecijfer + wedstrijddata sinds 13 okt";
     const most=b.duos.reduce((a,x)=>x.matches>a.matches?x:a);
     const best=b.duos.reduce((a,x)=>x.wins/x.matches>a.wins/a.matches?x:a);
     return [
-      {kind:"hero",theme:"purple",kicker:"Jouw Frambroos 2026",name:"Bennie",title:"De snor. De pass. Het praatje.",copy:"Een jaar waarin je het liefst de assist gaf. En daarna uitlegde waarom.",portrait:"xero-023"},
-      {theme:"gold",kicker:"Aanwezigheid",title:"Thuis wisten ze inmiddels waar je was.",number:fmt(c.matches),label:"wedstrijden in je clubcarrière",copy:"Je was in "+fmt(t.matches)+" van de "+fmt(data.clubMatches)+" gevolgde wedstrijden van de partij.",stats:[[pct(t.matches,data.clubMatches),"Aanwezigheid"],[fmt(Math.round(t.gameMinutes)),"Virtuele speelminuten"]],source:"Carrièretotaal EA; aanwezigheid en virtuele minuten sinds 13 okt."},
-      {theme:"cream",kicker:"Afmaken",title:"Schieten kon je al.",number:fmt(c.goals),label:"goals in je clubcarrière",copy:"Van de "+fmt(t.shots)+" geregistreerde schoten gingen er "+fmt(t.goals)+" in. De rest was voor de keeper of het achterliggende landschap.",stats:[[fmt(t.goals/t.matches,2),"Goals per wedstrijd"],[pct(t.goals,t.shots),"Conversie"]],source:"Carrièretotaal EA; rendement in gevolgde wedstrijden."},
-      {theme:"purple",kicker:"Aangever",title:"Zelf scoren is ook maar alleen.",number:fmt(c.assists),label:"assists in je clubcarrière",copy:"De meeste assists van de zes spelers. Je gaf er "+fmt(t.assists)+" sinds 13 oktober, waaronder "+fmt(session.assists)+" op één avond.",stats:[[fmt(t.assists/t.matches,2),"Assists per wedstrijd"],[fmt(t.passes),"Geslaagde passes"],[pct(t.passes,t.passAttempts),"Passnauwkeurigheid"],[fmt(session.matches),"Potjes op 26 oktober"]],source:"Carrièretotaal EA; overige cijfers sinds 13 okt."},
-      {theme:"dark",kicker:"Het vuile werk",title:"Soms stond je ook aan de goede kant van de bal.",number:fmt(t.tackles),label:"gewonnen tackles",copy:"Ook nog nuttig zonder de bal. Wie had dat gedacht?",stats:[[fmt(t.redCards),"Rode kaarten"],[pct(t.tackles,t.tackleAttempts),"Tackles geslaagd"],[fmt(t.tackleAttempts),"Tacklepogingen"],[fmt(t.interceptions),"Onderscheppingen*"]],source:tracked+" · *eventcodes: "+t.eventMatches+" wedstrijden"},
-      {theme:"gold",kicker:"De jury",title:"Het cijfer dat Bennie graag hoort.",number:fmt(c.rating,1),label:"gemiddelde rating volgens EA",copy:"De perfecte 10 verscheen drie keer op het scherm. De rest was volgens Bennie natuurlijk discutabel.",stats:[[fmt(c.mom),"MOTM carrière"],[fmt(t.mom),"MOTM sinds 13 okt"],[fmt(t.rating,1),"Rating sinds 13 okt"],[fmt(t.perfectRatings),"Perfecte tienen"]],source:"Carrièretotalen EA en gevolgde wedstrijden."},
-      {theme:"cream",kicker:"Resultaat",title:"Met Bennie kan het alle kanten op.",number:pct(t.wins,t.matches,1),label:"gewonnen wanneer jij meespeelde",copy:"Zonder jou won de club "+fmt(t.withoutWins)+" van "+fmt(t.withoutMatches)+" potjes. Te weinig om conclusies te trekken. Gelukkig maar.",stats:[[fmt(t.wins),"Gewonnen"],[fmt(t.draws),"Gelijk"],[fmt(t.losses),"Verloren"],[fmt(t.withoutMatches),"Wedstrijden zonder jou"]],source:tracked+" · aanwezigheid, geen causaal effect"},
-      {theme:"purple",kind:"duo",kicker:"Je maatje",title:"Samen op het veld.",number:fmt(most.matches),label:"wedstrijden met "+most.name,copy:"Jouw meest trouwe combinatie. De hoogste winratio had je met "+best.name+": "+pct(best.wins,best.matches,1)+".",bars:[most,best,...b.duos.filter(x=>x!==most&&x!==best)].map(x=>({label:x.name,value:x.matches,max:most.matches,display:fmt(x.matches)})),source:tracked+" · gedeelde wedstrijden, geen directe assists"},
-      {theme:"dark",kicker:"Niemand vroeg hierom",title:"De persoonlijke sponsor van iedere keeper.",number:fmt(t.savedShots),label:"schoten gered door de keeper",copy:"Niet alles ging erin. Maar tegen "+m.opponent+" gaf je wel "+fmt(m.assists)+" assists én maakte je zelf een goal.",stats:[[fmt(m.assists),"Assists in één pot"],[m.score,"Uitslag op 7 december"]],source:ev+" · record uit gevolgde wedstrijden"},
-      {kind:"award",theme:"dark",kicker:"Jouw Frambroos-award 2026",title:"DE GROTE AANGEVER",copy:"Niet zomaar een snor. De hofleverancier van de club.",portrait:"xero-023-vorm",stats:[[fmt(c.matches),"Wedstrijden"],[fmt(c.goals),"Goals"],[fmt(c.assists),"Assists"]],source:career}
+      {kind:"hero",theme:"dark",kicker:"Frambroos / Wrapped 2026",name:"Bennie",title:"De man, de snor, de assist.",copy:"300 potjes. En nog steeds weet jij precies hoe het beter kan.",portrait:"xero-023"},
+      {theme:"gold",kicker:"Speeltijd",title:"Een hobby die een beetje uit de hand liep.",number:fmt(c.matches),label:"wedstrijden voor Frambroos",copy:"Je stond langer op het veld dan Snoek thuis de was heeft gevouwen. Zeg je waarschijnlijk zelf.",stats:[[fmt(Math.round(t.gameMinutes)),"Virtuele speelminuten sinds 13 okt"],[pct(t.matches,data.clubMatches),"Aanwezigheid sinds 13 okt"]],source:"Wedstrijden: carrière · minuten: virtuele wedstrijdklok"},
+      {theme:"silver",kicker:"Afmaken",title:"Toch nog in het net.",number:fmt(c.goals),label:"doelpunten in je clubcarrière",copy:"Sinds oktober scoorde je gemiddeld iedere "+fmt(t.gameMinutes/t.goals)+" virtuele minuten. De keeper kon even bijkomen.",stats:[[fmt(c.goals/c.matches,2),"Goals per carrièrewedstrijd"],[pct(t.goals,t.shots),"Conversie sinds 13 okt"]],source:mixed},
+      {theme:"purple",kicker:"De aangever",title:"Wie heeft er nou zelf gescoord?",number:fmt(c.assists),label:"assists · de meeste van de club",copy:"Je ploeggenoten mogen inmiddels wel een bloemetje sturen.",stats:[[fmt(c.assists/c.matches,2),"Assists per carrièrewedstrijd"],[fmt(t.passes),"Geslaagde passes sinds 13 okt"],[fmt(t.throughBalls),"Steekpasses sinds 13 okt*"],[fmt(t.secondAssists),"Voorassists sinds 13 okt*"]],source:mixed+" · *eventdata: "+t.eventMatches+" potjes"},
+      {theme:"dark",kicker:"Het vuile werk",title:"Verdedigen? Blijkbaar ook.",number:fmt(t.tackles),label:"gewonnen tackles",copy:"Bedankt namens de gehele verdediging. Ook namens de mensen die na jouw sliding nog overeind stonden.",stats:[[fmt(t.interceptions),"Onderscheppingen*"],[pct(t.tackles,t.tackleAttempts),"Tackles geslaagd"]],source:tracked+" · *eventdata: "+t.eventMatches+" potjes"},
+      {theme:"gold",kicker:"Man of the Match",title:"Bescheiden blijven is optioneel.",number:fmt(c.mom)+"×",label:"man of the match",copy:"We weten het, Bennie. Je hoeft het niet nog een keer uit te leggen.",stats:[[fmt(c.rating,1),"Gemiddelde carrièrerating"],[fmt(t.perfectRatings),"Perfecte tienen sinds 13 okt"]],source:mixed},
+      {theme:"purple",kicker:"Clubimpact",title:"Je had overal een hand in.",number:pct(t.goals+t.assists,t.teamGoals,1),label:"betrokken bij de doelpunten van jouw team",copy:"Bij bijna de helft van de goals tijdens jouw wedstrijden stond je naam op de een of andere manier genoteerd.",meter:[{value:t.goals+t.assists,max:t.teamGoals}],stats:[[fmt(t.goals+t.assists),"Goals + assists"],[fmt(t.teamGoals),"Clubgoals met jou"],[pct(t.wins,t.matches,1),"Gewonnen met jou"],[fmt(t.wins),"Overwinningen met jou"]],source:tracked},
+      {kind:"duo",theme:"purple",kicker:"Je favoriete teamgenoot",title:most.name.toUpperCase()+".",number:fmt(most.matches),label:"wedstrijden samen",copy:"Of jullie het nou leuk vinden of niet. Samen weten jullie wie de echte sterkhouders zijn.",portraits:["xero-023","konijnenlover22"],stats:[[pct(most.wins,most.matches,1),"Samen gewonnen"],[pct(best.wins,best.matches,1),"Hoogste winratio: "+best.name]],source:tracked+" · gedeelde wedstrijden"},
+      {theme:"silver",kicker:"Jouw topavond",title:"De assistfabriek draaide overuren.",number:fmt(session.assists),label:"assists op één avond",copy:"Op "+session.date+" verdeelde je de ballen alsof het je laatste werkdag was.",match:{score:m.score,detail:"Tegen "+m.opponent+" op "+m.date},stats:[[fmt(session.matches),"Wedstrijden op die avond"],[fmt(m.assists),"Persoonlijk record assists in één pot"]],source:tracked+" · twee verschillende records"},
+      {theme:"dark",kicker:"De pijnlijke statistiek",title:"De reclameborden willen je spreken.",number:fmt(t.shots),label:"schoten gelost sinds 13 oktober",copy:"Je schiet graag hard. De keepers van de competitie hebben daar gemengde gevoelens over.",meter:[{value:t.goals,max:t.shots},{value:t.savedShots,max:t.shots}],stats:[[fmt(t.goals),"Schoten die erin gingen"],[fmt(t.savedShots),"Gered door de keeper*"]],source:tracked+" · *eventdata: "+t.eventMatches+" potjes"},
+      {kind:"badges",theme:"gold",kicker:"Frambroos Awards 2026",title:"Jouw erelijst.",awards:b.awards,source:"Records binnen de zes vaste spelers · carrière of sinds 13 okt"},
+      {kind:"poster",theme:"dark",kicker:"FRAMBROOS WRAPPED / 2026",name:"Bennie",role:"The Playmaker",portrait:"xero-023-vorm",stats:[[fmt(c.matches),"Wedstrijden"],[fmt(c.goals),"Goals"],[fmt(c.assists),"Assists"],[fmt(c.rating,1),"Rating"],[fmt(c.mom),"MOTM"],[fmt(c.goals+c.assists),"G+A"]],source:"Carrièretotalen · 23 december 2026"}
     ];
   }
   function statMarkup(stats) {return stats?.length?'<dl class="slide-stats">'+stats.map(([value,label])=>'<div class="slide-stat"><dt>'+esc(label)+'</dt><dd>'+esc(value)+'</dd></div>').join("")+'</dl>':"";}
-  function barsMarkup(bars) { return bars?.length?'<div class="bars">'+bars.map(b=>'<div class="bar-row"><span>'+esc(b.label)+'</span><strong>'+esc(b.display)+'</strong><div class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:'+Math.min(100,b.value/b.max*100)+'%"></span></div></div>').join("")+'</div>':""; }
+  function meterMarkup(meter) {
+    return meter?.length?'<div class="meter '+(meter.length>1?"dual":"")+'" aria-hidden="true">'+meter.map(x=>'<span style="width:'+Math.min(100,x.value/x.max*100)+'%"></span>').join("")+'</div>':"";
+  }
+  function matchMarkup(match) {return match?'<div class="match-strip"><strong>'+esc(match.score)+'</strong><span>'+esc(match.detail)+'</span></div>':"";}
+  function badgeMarkup(awards) {
+    const symbol={creator:"↗",defender:"◆",discipline:""};
+    return '<div class="badge-list">'+awards.map(a=>'<div class="award-row"><div class="award-medal '+esc(a.kind)+'" aria-hidden="true"><span class="award-symbol">'+symbol[a.kind]+'</span></div><div class="award-text"><h2>'+esc(a.title)+'</h2><p>'+esc(a.achievement)+' · '+fmt(a.value)+'</p><small>'+esc(a.scope)+'</small></div></div>').join("")+'</div>';
+  }
   function renderSlide(slide) {
     const heading='<p class="slide-kicker">'+esc(slide.kicker)+'</p>';
     const source=slide.source?'<p class="source">'+esc(slide.source)+'</p>':"";
     if(slide.kind==="hero") return photo(slide.portrait,"portrait","Bennie in Frambroos-tenue")+'<div class="slide-content">'+heading+'<h1 class="hero-name">'+esc(slide.name)+'<em>2026.</em></h1><div class="hero-bottom"><h2 class="slide-title">'+esc(slide.title)+'</h2><p class="slide-copy">'+esc(slide.copy)+'</p></div></div>';
-    if(slide.kind==="award") return photo(slide.portrait,"portrait","Bennie in actie")+'<div class="slide-content">'+heading+'<h1 class="slide-title">'+esc(slide.title)+'</h1><p class="slide-copy">'+esc(slide.copy)+'</p><div class="slide-main">'+statMarkup(slide.stats)+source+'</div></div>';
-    return '<div class="slide-content">'+heading+'<h1 class="slide-title">'+esc(slide.title)+'</h1><div class="slide-main"><p class="big-number '+(String(slide.number).length>4?"wide":"")+'">'+esc(slide.number)+'</p><p class="big-label">'+esc(slide.label)+'</p><p class="slide-copy">'+esc(slide.copy)+'</p>'+barsMarkup(slide.bars)+statMarkup(slide.stats)+source+'</div></div>';
+    if(slide.kind==="poster") return photo(slide.portrait,"portrait","Bennie in actie")+'<div class="slide-content">'+heading+'<img class="poster-logo" src="crest.png" alt="Frambroos"><h1 class="hero-name">'+esc(slide.name)+'</h1><p class="poster-role">'+esc(slide.role)+'</p><div class="slide-main">'+statMarkup(slide.stats)+source+'</div></div>';
+    if(slide.kind==="badges") return '<div class="slide-content">'+heading+'<h1 class="slide-title">'+esc(slide.title)+'</h1>'+badgeMarkup(slide.awards)+source+'</div>';
+    const duo=slide.kind==="duo"?'<div class="duo-photos">'+slide.portraits.map((p,i)=>photo(p,"",i?"Petra":"Bennie")).join("")+'</div>':"";
+    return '<div class="slide-content">'+heading+'<h1 class="slide-title">'+esc(slide.title)+'</h1>'+duo+'<div class="slide-main"><p class="big-number '+(String(slide.number).length>4?"wide":"")+'">'+esc(slide.number)+'</p><p class="big-label">'+esc(slide.label)+'</p>'+meterMarkup(slide.meter)+'<p class="slide-copy">'+esc(slide.copy)+'</p>'+matchMarkup(slide.match)+statMarkup(slide.stats)+source+'</div></div>';
+  }
+  async function downloadPoster(data) {
+    const loadImage=src=>new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>resolve(img);img.onerror=reject;img.src=src;});
+    const [portrait,crest]=await Promise.all([loadImage("players/xero-023-vorm.webp"),loadImage("crest.png")]);
+    const canvas=document.createElement("canvas");canvas.width=1080;canvas.height=1350;const ctx=canvas.getContext("2d");
+    const gradient=ctx.createRadialGradient(790,480,40,690,500,850);gradient.addColorStop(0,"#503375");gradient.addColorStop(.55,"#16121d");gradient.addColorStop(1,"#09090b");ctx.fillStyle=gradient;ctx.fillRect(0,0,1080,1350);
+    ctx.strokeStyle="#ffffff0e";ctx.lineWidth=2;for(let i=-900;i<1600;i+=135){ctx.beginPath();ctx.moveTo(i,0);ctx.lineTo(i-950,1350);ctx.stroke();}
+    ctx.fillStyle="#e8c85b";ctx.font="bold 26px Arial";ctx.fillText("FRAMBROOS WRAPPED / 2026",66,80);
+    ctx.drawImage(crest,930,50,82,82);ctx.fillStyle="#f7f5ef";ctx.font="900 142px Impact, Arial Narrow, Arial";ctx.fillText("BENNIE",60,219,915);
+    ctx.fillStyle="#e8c85b";ctx.font="bold 32px Arial";ctx.fillText("THE PLAYMAKER",66,273);
+    const scale=Math.min(835/portrait.width,840/portrait.height),w=portrait.width*scale,h=portrait.height*scale;ctx.drawImage(portrait,1080-w+40,970-h,w,h);
+    const fade=ctx.createLinearGradient(0,695,0,1060);fade.addColorStop(0,"#09090b00");fade.addColorStop(1,"#09090b");ctx.fillStyle=fade;ctx.fillRect(0,695,1080,655);
+    ctx.fillStyle="#09090b";ctx.fillRect(0,1058,1080,292);ctx.strokeStyle="#e8c85b";ctx.beginPath();ctx.moveTo(66,950);ctx.lineTo(1014,950);ctx.stroke();
+    const c=data.bennie.career,stats=[[fmt(c.matches),"WEDSTRIJDEN"],[fmt(c.goals),"GOALS"],[fmt(c.assists),"ASSISTS"],[fmt(c.rating,1),"RATING"],[fmt(c.mom),"MOTM"],[fmt(c.goals+c.assists),"G+A"]];
+    stats.forEach(([n,l],i)=>{const x=66+(i%3)*325,y=1035+Math.floor(i/3)*130;ctx.fillStyle="#f7f5ef";ctx.font="900 64px Arial";ctx.fillText(n,x,y);ctx.fillStyle="#aaa6b0";ctx.font="bold 21px Arial";ctx.fillText(l,x,y+34);});
+    ctx.fillStyle="#a5a1ad";ctx.font="20px Arial";ctx.fillText("Carrièretotalen · 23 december 2026",66,1310);
+    const blob=await new Promise(resolve=>canvas.toBlob(resolve,"image/png"));if(!blob)throw new Error("Poster kon niet worden gemaakt");
+    const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="frambroos-wrapped-bennie-2026.png";a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
   }
   function showStory(data) {
     const player=document.body.dataset.player;
@@ -76,6 +104,7 @@
       $("next").textContent=index===total-1?"↺":"→";
       $("next").setAttribute("aria-label",index===total-1?"Bekijk opnieuw":"Volgende slide");
       $("feedback").textContent="";
+      $("download").hidden=s.kind!=="poster";
       if(updateUrl)history.replaceState(null,"","#"+(index+1));
     }
     function go(i){index=Math.min(total-1,Math.max(0,i));paint();}
@@ -97,6 +126,7 @@
       if(!start)return;const dx=e.changedTouches[0].clientX-start[0],dy=e.changedTouches[0].clientY-start[1];
       if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.3)go(index+(dx<0?1:-1));start=null;
     },{passive:true});
+    $("download").addEventListener("click",async()=>{try{await downloadPoster(data);$("feedback").textContent="Poster gedownload.";}catch{$("feedback").textContent="Download mislukt. Probeer opnieuw.";}});
     $("share").addEventListener("click",async()=>{
       try{
         if(navigator.share){await navigator.share({title:"Bennie · Frambroos Wrapped 2026",url:location.href});return;}
@@ -106,7 +136,7 @@
     });
     paint();
   }
-  fetch("stats.json?v=1").then(r=>{if(!r.ok)throw new Error("Data niet gevonden");return r.json();}).then(data=>{
+  fetch("stats.json?v=2").then(r=>{if(!r.ok)throw new Error("Data niet gevonden");return r.json();}).then(data=>{
     if(document.body.dataset.page==="index")showRoster(data);else showStory(data);
   }).catch(()=>{
     const target=$("roster")||$("slide");target.textContent="Wrapped kon niet worden geladen. Vernieuw de pagina om het opnieuw te proberen.";
