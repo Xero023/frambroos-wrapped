@@ -17,7 +17,7 @@
       "name": "Petra",
       "photo": "konijnenlover22",
       "role": "De doelpuntenmachine",
-      "available": false
+      "available": true
     },
     {
       "id": "snoek",
@@ -145,5 +145,102 @@
       }
     ]
   },
-  "methodology": "Carrièretotalen uit het laatste EA-ledensnapshot. Wedstrijdstatistieken uit de league- en playoffwedstrijden vanaf 13 oktober tot en met 23 december; alleen spelerregels met positieve speelseconden tellen mee. Minuten zijn virtuele wedstrijdminuten. Eventcijfers zijn afgeleid uit de in de repository gedocumenteerde EA-eventcodes; lege eventregels zijn niet als nul geteld. Duovergelijkingen zijn beschrijvend, niet causaal."
+  "methodology": "Carrièretotalen uit het laatste EA-ledensnapshot. Wedstrijdstatistieken uit de league- en playoffwedstrijden vanaf 13 oktober tot en met 23 december; alleen spelerregels met positieve speelseconden tellen mee. Minuten zijn virtuele wedstrijdminuten. Eventcijfers zijn afgeleid uit de in de repository gedocumenteerde EA-eventcodes; lege eventregels zijn niet als nul geteld. Duovergelijkingen zijn beschrijvend, niet causaal.",
+  "petra": {
+    "career": {
+      "matches": 285,
+      "goals": 219,
+      "assists": 107,
+      "rating": 7.2,
+      "mom": 26
+    },
+    "tracked": {
+      "matches": 190,
+      "goals": 145,
+      "assists": 67,
+      "shots": 477,
+      "rating": 7.184210526315789,
+      "mom": 14,
+      "gameMinutes": 16264.916666666666,
+      "wins": 97,
+      "draws": 25,
+      "losses": 68,
+      "passes": 2240,
+      "passAttempts": 3092,
+      "tackles": 148,
+      "tackleAttempts": 1392,
+      "perfectRatings": 1,
+      "redCards": 0,
+      "eventMatches": 188,
+      "savedShots": 152,
+      "interceptions": 268,
+      "throughBalls": 537,
+      "secondAssists": 49,
+      "withoutMatches": 14,
+      "withoutWins": 5,
+      "teamGoals": 443
+    },
+    "duos": [
+      {
+        "name": "Bennie",
+        "matches": 182,
+        "wins": 92
+      },
+      {
+        "name": "Wheatley",
+        "matches": 136,
+        "wins": 71
+      },
+      {
+        "name": "Snoek",
+        "matches": 118,
+        "wins": 66
+      },
+      {
+        "name": "Mo",
+        "matches": 132,
+        "wins": 71
+      },
+      {
+        "name": "Terry",
+        "matches": 152,
+        "wins": 85
+      }
+    ],
+    "bestAssistMatch": {
+      "opponent": "Ascent",
+      "date": "17 december",
+      "assists": 3,
+      "goals": 2,
+      "score": "7–4"
+    },
+    "bestAssistSession": {
+      "date": "17 december",
+      "matches": 4,
+      "assists": 11
+    },
+    "awards": [
+      {
+        "kind": "finisher",
+        "title": "The Golden Boot",
+        "achievement": "Meeste doelpunten",
+        "value": 219,
+        "scope": "Carrière"
+      },
+      {
+        "kind": "allround",
+        "title": "The Total Threat",
+        "achievement": "Meeste goals + assists",
+        "value": 326,
+        "scope": "Carrière"
+      },
+      {
+        "kind": "keeper",
+        "title": "Keeper’s Favourite",
+        "achievement": "Meeste schoten gered door de keeper",
+        "value": 152,
+        "scope": "Sinds 13 oktober · beschikbare eventdata"
+      }
+    ]
+  }
 }
